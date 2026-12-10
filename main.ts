@@ -1,3 +1,6 @@
+// Entry contract: this program writes exactly one line — a one-sentence
+// developer horror story — to entry.txt in MAKEFUN_OUTPUT_DIR, with no
+// trailing newline. The line must stay byte-identical; do not edit it.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
